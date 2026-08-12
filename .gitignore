@@ -21,8 +21,6 @@ npm-debug.log*
 pnpm-debug.log*
 
 # Env / secrets
-.env
-.env.*
 !.env.example
 .astroid/
 
@@ -30,10 +28,13 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/*
-!.vscode/extensions.json
 
 # Misc
 .cache/
 .turbo/
 *.tgz
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
